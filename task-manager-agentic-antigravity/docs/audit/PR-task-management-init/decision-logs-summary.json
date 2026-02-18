@@ -1,0 +1,27 @@
+[
+    {
+        "timestamp": "2026-01-26T16:26:00",
+        "decision": "Modello Pydantic V2 creato per task",
+        "rationale": "Conformità alla regola pydantic-v2-standard."
+    },
+    {
+        "timestamp": "2026-01-26T16:27:00",
+        "decision": "Router async creato per task",
+        "rationale": "Conformità alla regola async-standard."
+    },
+    {
+        "timestamp": "2026-01-26T16:27:30",
+        "decision": "Service layer creato per task",
+        "rationale": "Separazione della logica di business e supporto async."
+    },
+    {
+        "timestamp": "2026-01-26T16:28:30",
+        "decision": "Test suite creato per task",
+        "rationale": "Validazione della funzionalità CRUD con pytest-asyncio."
+    },
+    {
+        "timestamp": "2026-01-26T16:56:00",
+        "decision": "Refactor api-tester skill",
+        "rationale": "Integrazione analisi statica AST per garantire conformità alle Rules anche se i test funzionali passano."
+    }
+]
